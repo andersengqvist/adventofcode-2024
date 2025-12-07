@@ -1,0 +1,43 @@
+Button A: X+94, Y+34
+Button B: X+22, Y+67
+Prize: X=8400, Y=5400
+
+nA*94 + nB*22 == 8400
+nA*34 + nb*67 == 5400
+
+34 *
+94 *
+
+nA*3196 + nB*748 = 285600
+nA*3196 + nB*6298 = 507600
+
+nA*0 + nB*5550 = 222000
+nB = 40
+
+----
+Button A: X+26, Y+66
+Button B: X+67, Y+21
+Prize: X=12748, Y=12176
+
+nA*26 + nB*67 == 12748
+nA*66 + nb*21 == 12176
+
+*66
+*26
+
+nA*1716 + nB*4422 = 841368
+nA*1716 + nB*546  = 316576
+
+nB*3876 = 524792
+nB = 135,39...
+
+
+y00 XOR x00 -> z00
+x00 AND y00 -> brj
+
+brj:
+thc XOR brj -> z01
+brj AND thc -> ngv
+
+thc:
+y01 XOR x01 -> thc
